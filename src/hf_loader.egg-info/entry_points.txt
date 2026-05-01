@@ -1,0 +1,2 @@
+[console_scripts]
+hf-loader = hf_loader.main:main
